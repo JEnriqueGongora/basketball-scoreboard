@@ -1,0 +1,109 @@
+@font-face {
+    font-family: 'Digital-Scoreboard';
+    src: url('./fonts/CursedTimerUlil-Aznm.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    min-width: 100vw;
+    min-height: 100vh;
+    background-image: linear-gradient(navy, black);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main-container {
+    width: 70vw;
+    display: flex;
+    flex-direction: column;
+    aspect-ratio: 16 / 9;
+}
+
+#teams-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.team-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 3vw;
+}
+
+.team-name {
+    color: red;
+    font-size: 4vw;
+    background-color: black;
+    font-family: 'Digital-Scoreboard', Helvetica, sans-serif;
+    align-self: stretch;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    line-height: 1;
+    padding: 2vw 0;
+    margin: 0;
+    border: 1vw dotted transparent;
+}
+
+@keyframes parpadeoLED {
+    0%   { border-color: transparent; }
+    25%  { border-color: red; }
+    50%  { border-color: transparent; }
+    100% { border-color: red; }
+}
+
+.score-counter {
+    padding: 4vw 0;
+    font-size: 8vw;
+    font-family: 'Digital-Scoreboard', Helvetica, sans-serif;
+    color: red;
+    background-color: black;
+    align-self: stretch;
+    display: flex;
+    justify-content: center; /* Centers horizontally */
+    align-items: center;
+    line-height: 1;
+    border: 1vw dotted transparent;
+    margin: 0;
+}
+
+.winning-score { 
+    border: 1vw dotted red;
+    animation: parpadeoLED 0.6s ease-in;
+}
+
+.buttons-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1vw;
+}
+
+.btn {
+    color: ivory;
+    font-size: 2vw;
+    background: none;
+    border: .3vw solid ivory;
+    border-radius: 0.8vw;
+}
+
+.btn-points {
+    width: 6vw;
+    height: 4vw;
+}
+
+#new-game-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+#new-game-btn {
+    width: 18vw;
+    height: 4vw;
+}
